@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+
+    <!-- Projeto alvo é Windows (seção 2 do VAULT.md); o teste de ACL usa APIs Windows-only de propósito -->
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="System.IO.FileSystem.AccessControl" Version="5.0.0" />
+    <PackageReference Include="xunit" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MonitorMemoria.Core\MonitorMemoria.Core.csproj" />
+    <ProjectReference Include="..\..\src\MonitorMemoria.Heuristica\MonitorMemoria.Heuristica.csproj" />
+    <ProjectReference Include="..\..\src\MonitorMemoria.IA\MonitorMemoria.IA.csproj" />
+    <ProjectReference Include="..\..\src\MonitorMemoria.Dados\MonitorMemoria.Dados.csproj" />
+    <ProjectReference Include="..\..\src\MonitorMemoria.Orquestrador\MonitorMemoria.Orquestrador.csproj" />
+  </ItemGroup>
+
+</Project>

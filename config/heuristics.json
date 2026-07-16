@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "regras": [
+    {
+      "padrao": "node_modules",
+      "tipo": "nome_pasta",
+      "classificacao": "lixo_provavel",
+      "motivo": "Dependências reinstaláveis via npm install"
+    },
+    {
+      "padrao": ".git",
+      "tipo": "nome_pasta",
+      "classificacao": "util",
+      "motivo": "Histórico de versionamento do repositório — nunca sugerir exclusão"
+    },
+    {
+      "padrao": "__pycache__",
+      "tipo": "nome_pasta",
+      "classificacao": "lixo_provavel",
+      "motivo": "Cache de bytecode Python, regenerado automaticamente"
+    },
+    {
+      "padrao": "bin",
+      "tipo": "nome_pasta",
+      "classificacao": "lixo_provavel",
+      "motivo": "Saída de build, reconstruível a partir do código-fonte"
+    },
+    {
+      "padrao": "obj",
+      "tipo": "nome_pasta",
+      "classificacao": "lixo_provavel",
+      "motivo": "Artefatos intermediários de build .NET, reconstruíveis"
+    },
+    {
+      "padrao": "AppData/Local/Temp",
+      "tipo": "caminho",
+      "classificacao": "lixo_provavel",
+      "motivo": "Pasta temporária do sistema"
+    },
+    {
+      "padrao": "AppData/Local/Google/Chrome/User Data/Default/Cache",
+      "tipo": "caminho",
+      "classificacao": "lixo_provavel",
+      "motivo": "Cache do navegador Chrome, regenerado automaticamente"
+    },
+    {
+      "padrao": "AppData/Local/Microsoft/Edge/User Data/Default/Cache",
+      "tipo": "caminho",
+      "classificacao": "lixo_provavel",
+      "motivo": "Cache do navegador Edge, regenerado automaticamente"
+    },
+    {
+      "padrao": "AppData/Local/Mozilla/Firefox/Profiles",
+      "tipo": "caminho",
+      "classificacao": "ambiguo",
+      "motivo": "Contém perfil do usuário (favoritos, senhas) além de cache — requer julgamento"
+    },
+    {
+      "padrao": "$RECYCLE.BIN",
+      "tipo": "nome_pasta",
+      "classificacao": "lixo_provavel",
+      "motivo": "Lixeira do Windows — itens já marcados para exclusão pelo usuário"
+    }
+  ]
+}

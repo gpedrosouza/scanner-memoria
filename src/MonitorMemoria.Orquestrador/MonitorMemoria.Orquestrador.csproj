@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\MonitorMemoria.Core\MonitorMemoria.Core.csproj" />
+    <ProjectReference Include="..\MonitorMemoria.Heuristica\MonitorMemoria.Heuristica.csproj" />
+    <ProjectReference Include="..\MonitorMemoria.IA\MonitorMemoria.IA.csproj" />
+    <ProjectReference Include="..\MonitorMemoria.Dados\MonitorMemoria.Dados.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
